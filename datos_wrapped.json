@@ -1,0 +1,155 @@
+{
+  "total_mensajes": 261936,
+  "mensajes": {
+    "Anto": 111148,
+    "Ale": 150788
+  },
+  "palabras_texto": {
+    "Anto": 490127,
+    "Ale": 597973
+  },
+  "promedio_palabras_msg": {
+    "Ale": 4.61,
+    "Anto": 4.97
+  },
+  "multimedia_omitido": {
+    "Ale": 21033,
+    "Anto": 12529
+  },
+  "dia_record": {
+    "fecha": "2026-04-01",
+    "mensajes": 3248
+  },
+  "mes_record": {
+    "mes": "2026-04",
+    "mensajes": 47718
+  },
+  "mensajes_por_mes": {
+    "2026-02": 8,
+    "2026-03": 17930,
+    "2026-04": 47718,
+    "2026-05": 47330,
+    "2026-06": 32497,
+    "2026-07": 28183,
+    "2026-08": 14485,
+    "2026-09": 19193,
+    "2026-10": 20168,
+    "2026-11": 15617,
+    "2026-12": 18807
+  },
+  "racha_maxima": {
+    "dias": 287,
+    "inicio": "2026-03-19",
+    "fin": "2026-12-30"
+  },
+  "tiempo_conversacion_estimado": {
+    "es_estimacion": true,
+    "nota": "No incluye llamadas; suma intervalos entre mensajes acotados por tope de gap.",
+    "umbral_pausa_horas": 4,
+    "max_gap_minutos": 20,
+    "sesiones_total": 300,
+    "horas_estimadas": 3087.4,
+    "dias_estimados": 128.64,
+    "formato": "128d 15h 27m",
+    "promedio_sesion_minutos": 617.5,
+    "sesion_mas_larga": {
+      "formato": "2d 7h 30m",
+      "inicio": "2026-06-12T07:31:00",
+      "fin": "2026-06-16T02:49:00",
+      "mensajes": 5163
+    }
+  },
+  "carino_detalle": {
+    "bebe": {
+      "Anto": 86,
+      "Ale": 217
+    },
+    "abubu?": {
+      "Ale": 37
+    },
+    "abubu": {
+      "Ale": 180
+    },
+    "amor?": {
+      "Ale": 363,
+      "Anto": 82
+    },
+    "amooooo": {
+      "Ale": 1
+    },
+    "te amo": {
+      "Ale": 1240,
+      "Anto": 797
+    },
+    "te quiero": {
+      "Anto": 79,
+      "Ale": 185
+    },
+    "tkm": {
+      "Ale": 4,
+      "Anto": 7
+    },
+    "te adoro": {
+      "Ale": 1
+    },
+    "te quiero mucho": {
+      "Ale": 2,
+      "Anto": 1
+    }
+  },
+  "carino_total": {
+    "Ale": 2230,
+    "Anto": 1052
+  },
+  "inicios_conversacion": {
+    "Anto": 142,
+    "Ale": 158
+  },
+  "dormidos": {
+    "Anto": 80,
+    "Ale": 57
+  },
+  "siestas_detalle": {
+    "Ale": {
+      "veces": 57,
+      "promedio_min": 10.9,
+      "total_horas": 10.4,
+      "formato": "10h 24m"
+    },
+    "Anto": {
+      "veces": 80,
+      "promedio_min": 18.2,
+      "total_horas": 24.2,
+      "formato": "1d 0h 13m"
+    }
+  },
+  "risas_familias": {
+    "ja / jajaja": {
+      "Anto": 1394,
+      "Ale": 131
+    },
+    "ji / jijiji": {
+      "Anto": 21,
+      "Ale": 47
+    },
+    "je / jejeje": {
+      "Anto": 18,
+      "Ale": 14
+    },
+    "kjj / kjjj": {
+      "Ale": 3
+    },
+    "asd / asdf": {},
+    "ksj / keysmash": {
+      "Ale": 35
+    }
+  },
+  "keysmash_extra": {
+    "Ale": 1580,
+    "Anto": 2123
+  },
+  "risas_total": {
+    "Ale": 1810,
+    "Anto": 3556
+  }
+}
